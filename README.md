@@ -1,5 +1,7 @@
 # gpt-image-gen
 
+![gpt-image-gen — generate images from Claude Code via the Codex CLI](assets/hero.png)
+
 A [Claude Code](https://claude.com/claude-code) skill that generates images from a
 text prompt using the **Codex CLI's built-in `imagegen` tool** — it runs under your
 logged-in ChatGPT account, so there is **no API key, no OpenAI Images API, and no
