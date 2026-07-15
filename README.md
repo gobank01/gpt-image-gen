@@ -44,7 +44,11 @@ python3 ~/.claude/skills/gpt-image-gen/scripts/gen_image.py "<prompt>" --out ~/D
 
 Useful flags: `--out <path>` (save location), `--ref <file-or-url>` (reference /
 mockup image), `--verbatim` (use the prompt exactly, no auto-enrichment),
-`--prompt-file <path>` (long prompts). See [SKILL.md](SKILL.md) for the full guide.
+`--prompt-file <path>` (long prompts).
+
+📖 **[USAGE.md](USAGE.md) — full guide (ภาษาไทย):** prerequisites, all flags,
+real examples, prompt-writing tips, using the gallery, and troubleshooting.
+See [SKILL.md](SKILL.md) for the agent-facing reference.
 
 ## How it works
 
