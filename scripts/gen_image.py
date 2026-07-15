@@ -75,7 +75,9 @@ def find_codex_image(since_ts: float) -> Path | None:
     if not GEN_DIR.exists():
         return None
     newest = None
-    for p in GEN_DIR.rglob("ig_*.png"):
+    # codex ≤0.139 names files ig_*.png; 0.140+ names them exec-*.png.
+    # GEN_DIR only holds codex output, so match any .png — future-proof.
+    for p in GEN_DIR.rglob("*.png"):
         try:
             mt = p.stat().st_mtime
         except OSError:
