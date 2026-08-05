@@ -12,6 +12,49 @@ Ships with a **34-category prompt gallery** (posters, UI mockups, anime, data-vi
 product/food, typography, Chinese text, and more) so the skill can adapt a proven
 prompt pattern instead of guessing.
 
+---
+
+## 🇹🇭 สกิลนี้คืออะไร (ภาษาไทย)
+
+**ปัญหา:** Claude Code สร้างรูปเองไม่ได้ อยากได้รูปทีต้องออกไปทำที่อื่นแล้วเอากลับมาแปะเอง
+
+**สกิลนี้แก้ให้:** พิมพ์ภาษาไทยบอก Claude ว่าอยากได้รูปแบบไหน → Claude ไปสั่ง **Codex CLI** ทำรูปให้ → ได้ไฟล์กลับมาในโปรเจคเลย ไม่ต้องออกไปไหน
+
+```
+พี่: ทำรูปเยาวราชตอนกลางคืน แสงนีออน แนวหนัง 16:9
+```
+
+### ดีตรงไหน
+
+| | |
+|---|---|
+| **ไม่ต้องมี API key** | ใช้บัญชี ChatGPT ที่ล็อกอิน Codex ไว้อยู่แล้ว |
+| **ไม่เสียเงินต่อรูป** | ไม่ได้ยิงผ่าน OpenAI Images API เลย |
+| **มีคลังพรอมต์ 34 หมวด** | โปสเตอร์ · UI mockup · อนิเมะ · กราฟข้อมูล · สินค้า/อาหาร · ตัวหนังสือ ฯลฯ |
+| **สั่งเป็นภาษาพูด** | บอกขนาด สี อารมณ์ อัตราส่วน ได้เลย ไม่ต้องท่องคำสั่ง |
+
+### ต้องมีอะไรก่อน
+
+1. [Codex CLI](https://github.com/openai/codex) ติดตั้งแล้ว และ **ล็อกอินบัญชี ChatGPT** ที่สร้างรูปได้ (Plus/Pro)
+2. Python 3.9 ขึ้นไป
+3. Claude Code
+
+### ติดตั้ง
+
+```bash
+git clone https://github.com/gobank01/gpt-image-gen.git ~/.claude/skills/gpt-image-gen
+```
+
+รีสตาร์ท Claude Code แล้วใช้ได้เลย — ขอรูปเมื่อไหร่มันเรียกเอง หรือพิมพ์ `/gpt-image-gen` ตรง ๆ ก็ได้
+
+### ใช้ไม่ได้กับอะไร
+
+แก้ไขรูปที่มีอยู่แล้ว · ลบพื้นหลัง · เรนเดอร์ตัวหนังสือ/หน้าจอเป็นรูป (ใช้ HTML→screenshot แทน)
+
+📖 **คู่มือเต็มภาษาไทย → [USAGE.md](USAGE.md)** — ทุกแฟล็ก ตัวอย่างจริง เทคนิคเขียนพรอมต์ และวิธีแก้ปัญหา
+
+---
+
 ## Requirements
 
 - [Codex CLI](https://github.com/openai/codex) installed and **logged in** to a
